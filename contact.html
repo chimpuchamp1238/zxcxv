@@ -1,0 +1,125 @@
+<!--  -->
+<!--  -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:300,400,500,600,700&family=Inter:300,400,500,600,700&display=swap" rel="stylesheet">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — La Maré</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      window.tailwind = window.tailwind || {};
+      window.tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Playfair Display"', 'serif'],
+              body: ['Inter', 'sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body style="font-family: 'Playfair Display', sans-serif;" class="w-full min-h-screen bg-white text-gray-800 font-body">
+    <header class="w-full bg-white/60 backdrop-blur sticky top-0 z-40 border-b border-gray-100">
+      <div class="w-full px-6 py-4 flex items-center justify-between max-w-none">
+        <a href="#" onclick="window.parent.handlePreviewNavigation(\'index.html\'); return false;" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-rose-500 to-pink-400 flex items-center justify-center text-white font-bold shadow">LM</div>
+          <div class="leading-tight">
+            <div class="text-lg font-display">La Maré</div>
+            <div class="text-xs text-gray-500 -mt-1">Coastal Cuisine & Wine</div>
+          </div>
+        </a>
+        <nav class="flex items-center gap-6">
+          <a href="#" onclick="window.parent.handlePreviewNavigation(\'index.html\'); return false;" class="text-sm hover:text-rose-600 transition">Home</a>
+          <a href="#" onclick="window.parent.handlePreviewNavigation(\'about.html\'); return false;" class="text-sm hover:text-rose-600 transition">About</a>
+          <a href="#" onclick="window.parent.handlePreviewNavigation(\'contact.html\'); return false;" class="text-sm hover:text-rose-600 transition font-medium">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="w-full max-w-none px-6 py-12">
+      <section class="w-full grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div>
+          <h1 class="font-display text-3xl">Get in touch</h1>
+          <p class="mt-2 text-gray-600">Have a question about our menu, private events, or reservations? Send us a message and we'll get back to you within one business day.</p>
+
+          <div class="mt-6 bg-rose-50 p-4 rounded">
+            <div class="font-medium">Address</div>
+            <div class="text-sm text-gray-600">123 Shoreline Ave, Harbor City</div>
+            <div class="mt-3 font-medium">Phone</div>
+            <div class="text-sm text-gray-600">(555) 123-4567</div>
+            <div class="mt-3 font-medium">Hours</div>
+            <div class="text-sm text-gray-600">Tue–Sun: 5pm — 11pm</div>
+          </div>
+
+          <div class="mt-6">
+            <img src="https://images.unsplash.com/photo-1634155119874-cab5d0665482?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwxMHx8c3R5bGl6ZWQlMjBtYXAlMjBzbmFwc2hvdCUyMHNob3dpbmclMjByZXN0YXVyYW50JTIwbG9jYXRpb24lMjBuZWFyJTIwdGhlJTIwY29hc3QlMjB3aXRoJTIwcGlufGVufDB8MHx8fDE3NTUxMTA1OTZ8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Map" class="w-full h-64 object-cover rounded shadow">
+          </div>
+        </div>
+
+        <div>
+          <form id="contactForm" class="bg-white p-6 rounded shadow">
+            <label class="block">
+              <span class="text-sm text-gray-600">Name</span>
+              <input id="cname" type="text" required class="mt-1 w-full p-3 border rounded" />
+            </label>
+            <label class="block mt-4">
+              <span class="text-sm text-gray-600">Email</span>
+              <input id="cemail" type="email" required class="mt-1 w-full p-3 border rounded" />
+            </label>
+            <label class="block mt-4">
+              <span class="text-sm text-gray-600">Message</span>
+              <textarea id="cmessage" rows="6" required class="mt-1 w-full p-3 border rounded"></textarea>
+            </label>
+            <div class="mt-4 flex items-center gap-3">
+              <button type="submit" class="bg-rose-500 text-white px-4 py-2 rounded">Send Message</button>
+              <div id="contactStatus" class="text-sm text-green-600 hidden">Message sent — we'll reply soon!</div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="w-full mt-12">
+        <h2 class="font-display text-2xl">Catering & Events</h2>
+        <p class="mt-2 text-gray-600">We offer custom menus and event planning for private dinners, rehearsal dinners, anniversaries, and corporate events. Fill out the contact form and include "Events" in the subject to receive our events packet.</p>
+      </section>
+    </main>
+
+    <footer class="w-full bg-white border-t border-gray-100 mt-12">
+      <div class="w-full px-6 py-8 flex items-center justify-between max-w-none">
+        <div>
+          <div class="font-display">La Maré</div>
+          <div class="text-sm text-gray-500">123 Shoreline Ave, Harbor City</div>
+        </div>
+        <a href="#" onclick="window.parent.handlePreviewNavigation(\'index.html\'); return false;" class="bg-rose-500 text-white px-4 py-2 rounded">Back to Home</a>
+      </div>
+    </footer>
+
+    <script>
+      // Simple contact form experience
+      const contactForm = document.getElementById('contactForm');
+      const contactStatus = document.getElementById('contactStatus');
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('cname').value.trim();
+        const email = document.getElementById('cemail').value.trim();
+        const message = document.getElementById('cmessage').value.trim();
+        if (!name || !email || !message) {
+          alert('Please fill in all fields.');
+          return;
+        }
+        contactStatus.classList.remove('hidden');
+        contactForm.reset();
+        setTimeout(() => contactStatus.classList.add('hidden'), 4000);
+      });
+    </script>
+  </body>
+</html>
