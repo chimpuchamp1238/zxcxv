@@ -1,0 +1,313 @@
+<!--  -->
+<!--  -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:300,400,500,600,700&family=Inter:300,400,500,600,700&display=swap" rel="stylesheet">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>La Maré | Coastal Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <script>
+      window.tailwind = window.tailwind || {};
+      window.tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['"Playfair Display"', 'serif'],
+              body: ['Inter', 'sans-serif']
+            }
+          }
+        }
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body style="font-family: 'Playfair Display', sans-serif;" class="w-full min-h-screen bg-gradient-to-b from-rose-50 via-white to-rose-50 text-gray-800 font-body">
+    <!-- Full width header / nav -->
+    <header class="w-full bg-white/60 backdrop-blur sticky top-0 z-40 border-b border-gray-100">
+      <div class="w-full px-6 py-4 flex items-center justify-between max-w-none">
+        <a href="#" onclick="window.parent.handlePreviewNavigation(\'index.html\'); return false;" class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-rose-500 to-pink-400 flex items-center justify-center text-white font-bold shadow">LM</div>
+          <div class="leading-tight">
+            <div class="text-lg font-display">La Maré</div>
+            <div class="text-xs text-gray-500 -mt-1">Coastal Cuisine & Wine</div>
+          </div>
+        </a>
+        <nav class="hidden md:flex items-center gap-6">
+          <a href="#" onclick="window.parent.handlePreviewNavigation(\'index.html\'); return false;" class="text-sm hover:text-rose-600 transition">Home</a>
+          <a href="#" onclick="window.parent.handlePreviewNavigation(\'about.html\'); return false;" class="text-sm hover:text-rose-600 transition">About</a>
+          <a href="#" onclick="window.parent.handlePreviewNavigation(\'contact.html\'); return false;" class="text-sm hover:text-rose-600 transition">Contact</a>
+          <button id="bookNowTop" class="ml-4 bg-rose-500 hover:bg-rose-600 text-white px-4 py-2 rounded shadow-sm transition transform hover:scale-105">Book a Table</button>
+        </nav>
+        <div class="md:hidden">
+          <button id="mobileMenuBtn" class="p-2 bg-white rounded shadow hover:bg-gray-50">Menu</button>
+        </div>
+      </div>
+      <!-- Mobile menu -->
+      <div id="mobileMenu" class="hidden px-6 pb-4 md:hidden">
+        <a href="#" onclick="window.parent.handlePreviewNavigation(\'index.html\'); return false;" class="block py-2">Home</a>
+        <a href="#" onclick="window.parent.handlePreviewNavigation(\'about.html\'); return false;" class="block py-2">About</a>
+        <a href="#" onclick="window.parent.handlePreviewNavigation(\'contact.html\'); return false;" class="block py-2">Contact</a>
+        <button id="bookNowMobile" class="mt-2 w-full bg-rose-500 hover:bg-rose-600 text-white px-4 py-2 rounded">Book a Table</button>
+      </div>
+    </header>
+
+    <!-- Hero Section full width -->
+    <main class="w-full max-w-none">
+      <section class="w-full relative">
+        <div class="w-full h-[60vh] md:h-[70vh] bg-cover bg-center flex items-center" style="background-image: url('{{image: an overhead hero photo of an elegant coastal restaurant table with seafood dishes, wine glasses, and soft natural light}}');">
+          <div class="w-full bg-gradient-to-r from-black/40 via-black/10 to-transparent px-6 py-12">
+            <div class="w-full md:w-2/3 lg:w-1/2">
+              <h1 class="text-4xl md:text-6xl font-display text-white leading-tight drop-shadow">La Maré — Coastal flavors, modern craft</h1>
+              <p class="mt-4 text-white/90">Seasonal tasting menus, locally sourced seafood, and an award-winning wine list. Join us where the tide meets the table.</p>
+              <div class="mt-6 flex gap-3">
+                <button id="bookNowHero" class="bg-rose-500 hover:bg-rose-600 text-white px-5 py-3 rounded font-medium transition transform hover:scale-105">Reserve a Table</button>
+                <a href="#menu" class="bg-white/90 hover:bg-white px-5 py-3 rounded text-gray-800 transition">View Menu</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Highlights -->
+      <section class="w-full px-6 py-12">
+        <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded shadow hover:shadow-lg transition transform hover:-translate-y-1">
+            <h3 class="font-display text-xl">Fresh & Local</h3>
+            <p class="mt-2 text-sm text-gray-600">Our seafood is sourced daily from local fishermen to guarantee freshness and sustainability.</p>
+          </div>
+          <div class="p-6 bg-white rounded shadow hover:shadow-lg transition transform hover:-translate-y-1">
+            <h3 class="font-display text-xl">Tasting Menus</h3>
+            <p class="mt-2 text-sm text-gray-600">Chef curated seasonal tasting menus with optional wine pairings crafted by our sommelier.</p>
+          </div>
+          <div class="p-6 bg-white rounded shadow hover:shadow-lg transition transform hover:-translate-y-1">
+            <h3 class="font-display text-xl">Cozy Ambience</h3>
+            <p class="mt-2 text-sm text-gray-600">A warm, elegant dining room overlooking the water — perfect for celebrations and quiet dinners alike.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Menu section with filters -->
+      <section id="menu" class="w-full px-6 py-12 bg-rose-50">
+        <div class="w-full flex items-center justify-between">
+          <h2 class="text-3xl font-display">Menu</h2>
+          <div class="flex gap-2 items-center">
+            <button data-cat="all" class="menuFilter btn text-sm bg-white px-3 py-1 rounded shadow-sm hover:bg-gray-100 transition">All</button>
+            <button data-cat="starters" class="menuFilter btn text-sm bg-white px-3 py-1 rounded shadow-sm hover:bg-gray-100 transition">Starters</button>
+            <button data-cat="mains" class="menuFilter btn text-sm bg-white px-3 py-1 rounded shadow-sm hover:bg-gray-100 transition">Mains</button>
+            <button data-cat="desserts" class="menuFilter btn text-sm bg-white px-3 py-1 rounded shadow-sm hover:bg-gray-100 transition">Desserts</button>
+          </div>
+        </div>
+
+        <div class="w-full mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Menu item 1 -->
+          <article class="menuItem p-4 bg-white rounded shadow hover:shadow-lg transition" data-category="starters">
+            <img class="w-full h-40 object-cover rounded" src="https://images.unsplash.com/photo-1629726265565-d00b27c02196?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHw4fHxjbG9zZS11cCUyMG9mJTIwYSUyMHBsYXRlZCUyMHNjYWxsb3AlMjBzdGFydGVyJTIwd2l0aCUyMG1pY3JvZ3JlZW5zJTIwYW5kJTIwY2l0cnVzfGVufDB8MHx8fDE3NTUxMTA1ODV8MA&ixlib=rb-4.1.0&q=80&w=1080" alt="Scallops">
+            <div class="mt-3 flex items-start justify-between">
+              <div>
+                <h4 class="font-display">Seared Scallops</h4>
+                <p class="text-sm text-gray-500">Citrus gremolata, edible flowers</p>
+              </div>
+              <div class="text-rose-600 font-medium">$18</div>
+            </div>
+          </article>
+
+          <!-- Menu item 2 -->
+          <article class="menuItem p-4 bg-white rounded shadow hover:shadow-lg transition" data-category="mains">
+            <img class="w-full h-40 object-cover rounded" src="https://images.unsplash.com/photo-1567580730151-e4a2ceef0ec5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwyfHxncmlsbGVkJTIwd2hvbGUlMjBmaXNoJTIwb24lMjBhJTIwd29vZGVuJTIwYm9hcmQlMjBzZXJ2ZWQlMjB3aXRoJTIwY2hhcnJlZCUyMGxlbW9uJTIwYW5kJTIwaGVyYnN8ZW58MHwwfHx8MTc1NTExMDU4Nnww&ixlib=rb-4.1.0&q=80&w=1080" alt="Grilled Fish">
+            <div class="mt-3 flex items-start justify-between">
+              <div>
+                <h4 class="font-display">Grilled Branzino</h4>
+                <p class="text-sm text-gray-500">Charred lemon, herb butter</p>
+              </div>
+              <div class="text-rose-600 font-medium">$34</div>
+            </div>
+          </article>
+
+          <!-- Menu item 3 -->
+          <article class="menuItem p-4 bg-white rounded shadow hover:shadow-lg transition" data-category="mains">
+            <img class="w-full h-40 object-cover rounded" src="https://pixabay.com/get/g1f79d1b22ac3c3910c7d6337e8add3d0c0618ce2b44a88b75eec5f9c4385810e06e7fac02deb94302b1dd8d52adeb65f0725c3a1bbc85f4409d29ce6346b3dff_640.jpg" alt="Risotto">
+            <div class="mt-3 flex items-start justify-between">
+              <div>
+                <h4 class="font-display">Saffron Risotto</h4>
+                <p class="text-sm text-gray-500">Local shrimp, parmesan</p>
+              </div>
+              <div class="text-rose-600 font-medium">$28</div>
+            </div>
+          </article>
+
+          <!-- Menu item 4 -->
+          <article class="menuItem p-4 bg-white rounded shadow hover:shadow-lg transition" data-category="desserts">
+            <img class="w-full h-40 object-cover rounded" src="https://pixabay.com/get/g5041782baa5d7fe64fa13086457532121cdd8a6e1a1ae0e5c938df80077f910c219334f1ba9f9a19cc12d779e7936e285e5f5115a063a49f94558fef5b80dcdb_640.jpg" alt="Lemon Tart">
+            <div class="mt-3 flex items-start justify-between">
+              <div>
+                <h4 class="font-display">Lemon Tart</h4>
+                <p class="text-sm text-gray-500">Vanilla crème fraîche</p>
+              </div>
+              <div class="text-rose-600 font-medium">$12</div>
+            </div>
+          </article>
+
+          <!-- Menu item 5 -->
+          <article class="menuItem p-4 bg-white rounded shadow hover:shadow-lg transition" data-category="starters">
+            <img class="w-full h-40 object-cover rounded" src="https://pixabay.com/get/g7db27e13788fbf239741f430dedafd5055a4869f1c4c7a396d90425c68dcb80f927de7f919625f94f126d52c714f699b3efd7b8f6f7818effacafb3925ed6986_640.jpg" alt="Burrata">
+            <div class="mt-3 flex items-start justify-between">
+              <div>
+                <h4 class="font-display">Heirloom Burrata</h4>
+                <p class="text-sm text-gray-500">Basil oil, grilled sourdough</p>
+              </div>
+              <div class="text-rose-600 font-medium">$16</div>
+            </div>
+          </article>
+
+          <!-- Menu item 6 -->
+          <article class="menuItem p-4 bg-white rounded shadow hover:shadow-lg transition" data-category="desserts">
+            <img class="w-full h-40 object-cover rounded" src="https://images.pexels.com/photos/6492104/pexels-photo-6492104.jpeg?auto=compress&cs=tinysrgb&h=650&w=940" alt="Chocolate Dessert">
+            <div class="mt-3 flex items-start justify-between">
+              <div>
+                <h4 class="font-display">Chocolate Mosaic</h4>
+                <p class="text-sm text-gray-500">Hazelnut crumble, olive oil ice cream</p>
+              </div>
+              <div class="text-rose-600 font-medium">$14</div>
+            </div>
+          </article>
+        </div>
+
+        <div class="w-full mt-8 text-center">
+          <a href="#" onclick="window.parent.handlePreviewNavigation(\'contact.html\'); return false;" class="inline-block bg-white px-6 py-3 rounded shadow hover:bg-gray-100 transition">See Full Menu & Private Events</a>
+        </div>
+      </section>
+
+      <!-- Reviews & CTA -->
+      <section class="w-full px-6 py-12">
+        <div class="w-full grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="p-6 bg-white rounded shadow">
+            <p class="text-gray-600">"The tasting menu was exquisite. Every dish had a story and the wine pairings elevated the experience."</p>
+            <div class="mt-4 font-medium text-sm">— Food & Wine Magazine</div>
+          </div>
+          <div class="p-6 bg-white rounded shadow text-center">
+            <h3 class="font-display text-2xl">Private Events</h3>
+            <p class="mt-2 text-gray-600">Host an intimate dinner or a cocktail reception with bespoke menus and exclusive access to our wine cellar.</p>
+            <a href="#" onclick="window.parent.handlePreviewNavigation(\'contact.html\'); return false;" class="mt-4 inline-block bg-rose-500 text-white px-4 py-2 rounded">Inquire</a>
+          </div>
+          <div class="p-6 bg-white rounded shadow flex flex-col justify-between">
+            <div>
+              <h3 class="font-display text-2xl">Hours</h3>
+              <p class="mt-2 text-gray-600">Tue–Sun: 5pm — 11pm<br/>Mon: Closed</p>
+            </div>
+            <div class="mt-4 text-right text-sm text-gray-500">Walk-ins welcome depending on availability</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer full width -->
+    <footer class="w-full bg-white border-t border-gray-100 mt-12">
+      <div class="w-full px-6 py-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <div class="font-display text-lg">La Maré</div>
+          <div class="text-sm text-gray-500">123 Shoreline Ave, Harbor City</div>
+          <div class="text-sm text-gray-500 mt-2">(555) 123-4567</div>
+        </div>
+        <div class="flex gap-4 items-center">
+          <a href="#" onclick="window.parent.handlePreviewNavigation(\'about.html\'); return false;" class="text-sm hover:text-rose-600 transition">About</a>
+          <a href="#" onclick="window.parent.handlePreviewNavigation(\'contact.html\'); return false;" class="text-sm hover:text-rose-600 transition">Contact</a>
+          <a href="#menu" class="text-sm hover:text-rose-600 transition">Menu</a>
+        </div>
+        <div class="text-sm text-gray-400">© <span id="year"></span> La Maré. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <!-- Reservation Modal -->
+    <div id="reservationModal" class="fixed inset-0 hidden z-50 items-center justify-center bg-black/40">
+      <div class="w-full max-w-2xl bg-white rounded shadow-lg p-6 mx-4 w-full">
+        <div class="flex items-start justify-between">
+          <h3 class="font-display text-2xl">Reserve a Table</h3>
+          <button id="closeModal" class="text-gray-500 hover:text-gray-800">Close</button>
+        </div>
+        <form id="reservationForm" class="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4">
+          <input type="text" id="name" placeholder="Full name" required class="p-3 border rounded" />
+          <input type="tel" id="phone" placeholder="Phone" required class="p-3 border rounded" />
+          <input type="email" id="email" placeholder="Email" required class="p-3 border rounded" />
+          <input type="datetime-local" id="datetime" required class="p-3 border rounded" />
+          <select id="people" class="p-3 border rounded">
+            <option value="2">2 people</option>
+            <option value="4">4 people</option>
+            <option value="6">6 people</option>
+            <option value="8">8 people</option>
+          </select>
+          <button type="submit" class="bg-rose-500 text-white px-4 py-3 rounded">Request Reservation</button>
+          <textarea id="notes" placeholder="Notes (allergies, occasion...)" class="md:col-span-2 p-3 border rounded"></textarea>
+        </form>
+        <div id="reservationMsg" class="mt-4 hidden p-3 bg-green-50 text-green-700 rounded"></div>
+      </div>
+    </div>
+
+    <script>
+      // Basic interactivity: mobile menu, modal, menu filters, forms
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      let mobileOpen = false;
+      mobileBtn.addEventListener('click', () => {
+        mobileOpen = !mobileOpen;
+        mobileMenu.classList.toggle('hidden', !mobileOpen);
+      });
+
+      // Reservation modal logic
+      const reservationModal = document.getElementById('reservationModal');
+      const openBtns = document.querySelectorAll('#bookNowTop, #bookNowHero, #bookNowMobile');
+      openBtns.forEach(b => b && b.addEventListener('click', () => {
+        reservationModal.classList.remove('hidden');
+        reservationModal.classList.add('flex');
+      }));
+      document.getElementById('closeModal').addEventListener('click', () => {
+        reservationModal.classList.add('hidden');
+        reservationModal.classList.remove('flex');
+      });
+
+      // Reservation form simple validation & response
+      const reservationForm = document.getElementById('reservationForm');
+      const reservationMsg = document.getElementById('reservationMsg');
+      reservationForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('name').value.trim();
+        if (!name) return alert('Please enter your name');
+        reservationMsg.textContent = `Thanks ${name}! We've received your request. We'll contact you shortly to confirm.`;
+        reservationMsg.classList.remove('hidden');
+        reservationForm.reset();
+        setTimeout(() => {
+          reservationModal.classList.add('hidden');
+          reservationModal.classList.remove('flex');
+          reservationMsg.classList.add('hidden');
+        }, 3000);
+      });
+
+      // Menu filter
+      const filterButtons = document.querySelectorAll('.menuFilter');
+      const menuItems = document.querySelectorAll('.menuItem');
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const cat = btn.getAttribute('data-cat');
+          filterButtons.forEach(b => b.classList.remove('ring-2', 'ring-rose-200'));
+          btn.classList.add('ring-2', 'ring-rose-200');
+          menuItems.forEach(item => {
+            if (cat === 'all' || item.getAttribute('data-category') === cat) {
+              item.classList.remove('hidden');
+            } else {
+              item.classList.add('hidden');
+            }
+          });
+        });
+      });
+
+    </script>
+  </body>
+</html>
